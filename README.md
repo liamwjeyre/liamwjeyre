@@ -31,6 +31,12 @@ The prototype uses synthetic data and transparent keyword-based retrieval. It is
 
 A complementary AI-assisted prototype for policy-based ticket classification, evidence-grounded drafts, incident escalation, human-review simulation and pilot economics. Includes an inactive credential-free n8n workflow and an optional Claude integration requiring configuration. Synthetic data only; no customer sends or live model results.
 
+### AI Governance & Risk Lab
+
+[**Explore the interactive governance platform**](https://liamwjeyre.github.io/ai-governance-risk-lab/) · [View source, tests and regulatory references](https://github.com/liamwjeyre/ai-governance-risk-lab)
+
+An independent responsible AI governance prototype linking a fictional use-case register, internal risk matrix, regulatory screening prompts, control evidence, incident response exercises and session audit exports. Demonstrates independent review gates, not actual approval, legal advice or compliance certification.
+
 ## Leadership and transformation experience
 
 - Enterprise and specialised support delivery manager at Shopify, leading a team of 10 specialists.

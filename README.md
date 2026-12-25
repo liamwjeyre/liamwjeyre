@@ -4,7 +4,7 @@
 
 I combine 15 years of professional experience with hands-on AI enablement, customer experience and operational leadership. My focus is on turning real business problems into practical solutions that people can adopt, measure and improve.
 
-## Featured project
+## Featured projects
 
 ### Support Intelligence Lab
 
@@ -18,6 +18,12 @@ An independent, AI-assisted portfolio prototype exploring how enterprise operati
 - Define a responsible pilot, evaluate outcomes and validate assumptions before scaling.
 
 The prototype uses synthetic data and transparent keyword-based retrieval. It is not a production LLM system, an employer product or a claim of realised financial savings.
+
+### Support Automation Lab
+
+[**Explore the live interactive demo**](https://liamwjeyre.github.io/support-automation-lab/) · [View n8n workflows and methodology](https://github.com/liamwjeyre/support-automation-lab)
+
+A complementary AI-assisted prototype for policy-based ticket classification, evidence-grounded drafts, incident escalation, human-review simulation and pilot economics. Includes an inactive credential-free n8n workflow and an optional Claude integration requiring configuration. Synthetic data only; no customer sends or live model results.
 
 ## Leadership and transformation experience
 

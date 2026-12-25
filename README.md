@@ -37,6 +37,12 @@ A complementary AI-assisted prototype for policy-based ticket classification, ev
 
 An independent responsible AI governance prototype linking a fictional use-case register, internal risk matrix, regulatory screening prompts, control evidence, incident response exercises and session audit exports. Demonstrates independent review gates, not actual approval, legal advice or compliance certification.
 
+### Talent & Performance Intelligence Lab
+
+[**Explore the interactive development workspace**](https://liamwjeyre.github.io/talent-development-lab/) · [View source, tests and methodology](https://github.com/liamwjeyre/talent-development-lab)
+
+A human-led development prototype connecting context-agreed evidence, voluntary career exploration, coaching discussion briefs, shared learning activities and illustrative preparation capacity. Fictional data only; no employee scoring, inferred readiness, promotion or employment decisions.
+
 ## Leadership and transformation experience
 
 - Enterprise and specialised support delivery manager at Shopify, leading a team of 10 specialists.

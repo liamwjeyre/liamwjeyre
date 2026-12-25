@@ -6,6 +6,12 @@ I combine 15 years of professional experience with hands-on AI enablement, custo
 
 ## Featured projects
 
+### Enterprise AI Transformation Command Centre
+
+[**Explore the interactive executive dashboard**](https://liamwjeyre.github.io/ai-transformation-command-centre/) · [View source, tests and methodology](https://github.com/liamwjeyre/ai-transformation-command-centre)
+
+A strategic AI adoption and transformation planning prototype connecting opportunity prioritisation, departmental readiness, governance gates, a 90-day roadmap and commercial scenario modelling. All data and results are synthetic; pilot eligibility is not actual approval, and capacity value is not realised savings.
+
 ### Support Intelligence Lab
 
 [**Explore the live interactive demo**](https://liamwjeyre.github.io/support-intelligence-lab/) · [View source, methodology and tests](https://github.com/liamwjeyre/support-intelligence-lab)

@@ -4,7 +4,15 @@
 
 I combine 15 years of professional experience with hands-on AI enablement, customer experience and operational leadership. My focus is on turning real business problems into practical solutions that people can adopt, measure and improve.
 
+[**Visit my professional portfolio and career summary**](https://liamwjeyre.github.io/)
+
 ## Featured projects
+
+### AI Transformation Business Case
+
+[**Explore the interactive investment case**](https://liamwjeyre.github.io/ai-transformation-business-case/) · [View source, financial methodology and tests](https://github.com/liamwjeyre/ai-transformation-business-case)
+
+An independent AI-assisted three-year commercial planning prototype with editable assumptions, downside/expected/upside scenarios, cash ROI, NPV, interpolated payback, governance prerequisites, benefits ledger and executive brief export. Hypothetical cash-convertible benefits are separated from non-cash capacity; finance and quality validation remain pending in the default case. No realised ROI or financial approval is claimed.
 
 ### Enterprise AI Transformation Command Centre
 

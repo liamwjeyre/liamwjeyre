@@ -43,6 +43,12 @@ An independent responsible AI governance prototype linking a fictional use-case 
 
 A human-led development prototype connecting context-agreed evidence, voluntary career exploration, coaching discussion briefs, shared learning activities and illustrative preparation capacity. Fictional data only; no employee scoring, inferred readiness, promotion or employment decisions.
 
+### Enterprise AI Knowledge Assistant
+
+[**Explore the interactive knowledge assistant**](https://liamwjeyre.github.io/enterprise-ai-knowledge-assistant/) · [View source, tests and local Claude integration](https://github.com/liamwjeyre/enterprise-ai-knowledge-assistant)
+
+An original AI-assisted enterprise RAG reference prototype with approved-source BM25 retrieval, exact passage citations, abstention, version-aware source inspection and labelled retrieval evaluation. The public demo is evidence-only; the optional loopback service supports sample-only Claude candidate generation with citation and quotation checks. Synthetic data only; no live provider call was made in testing.
+
 ## Leadership and transformation experience
 
 - Enterprise and specialised support delivery manager at Shopify, leading a team of 10 specialists.

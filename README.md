@@ -49,6 +49,12 @@ A human-led development prototype connecting context-agreed evidence, voluntary 
 
 An original AI-assisted enterprise RAG reference prototype with approved-source BM25 retrieval, exact passage citations, abstention, version-aware source inspection and labelled retrieval evaluation. The public demo is evidence-only; the optional loopback service supports sample-only Claude candidate generation with citation and quotation checks. Synthetic data only; no live provider call was made in testing.
 
+### Clinical Cloud Resilience Lab
+
+[**Explore the interactive cloud architecture case study**](https://liamwjeyre.github.io/clinical-cloud-resilience-lab/) · [View source, architecture decisions and tests](https://github.com/liamwjeyre/clinical-cloud-resilience-lab)
+
+An independent, AI-assisted redesign of a fictional healthcare cloud migration exercise, connecting hybrid architecture, data residency, explicit security and recovery controls, peak-demand modelling, cost sensitivity and gated migration decisions. The default configuration satisfies 24 independent design rules in a simulation; implementation, procurement and operational evidence are still required.
+
 ## Leadership and transformation experience
 
 - Enterprise and specialised support delivery manager at Shopify, leading a team of 10 specialists.
